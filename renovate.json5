@@ -6,7 +6,8 @@
     ":gitSignOff"
   ],
 
-  "reviewersFromCodeOwners": true,
+  "reviewers": ["team:client-dependabot-reviewers"],
+  "reviewersFromCodeOwners": false,
 
   "semanticCommits": "enabled",
   "semanticCommitType": "chore",
